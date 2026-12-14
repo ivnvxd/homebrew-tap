@@ -1,7 +1,7 @@
 # The Homebrew cask for the ivnvxd/tap tap. The release workflow fills in the version and the checksum.
 cask "mc6-virtual" do
-  version "0.4.1"
-  sha256 "1d201121feb0ddcaf9b1d92ac034cfa7f5d83a99c6dfa5372a5e7945848507d9"
+  version "0.4.2"
+  sha256 "7fd376746b13ab82e9795cd1be0aa3bd9b8e11cbe1057ad2ffd372c3c4b4ce52"
 
   url "https://github.com/ivnvxd/mc6-virtual/releases/download/v#{version}/MC6-Virtual-#{version}.zip"
   name "MC6 Virtual"
